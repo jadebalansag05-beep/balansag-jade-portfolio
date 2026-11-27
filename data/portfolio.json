@@ -50,21 +50,13 @@
   ],
   "projects": [
     {
-      "title": "BestDPS",
-      "description": "A website that i created just to practice my HTML, CSS and skills.",
-      "image": "images/project1.jpg",
-      "imageAlt": "Title card for the BestDPS website project",
-      "technologies": ["HTML", "CSS", "JavaScript"],
-      "link": "https://github.com/"
-    },
-    
-    {
       "title": "Pet Shelter Management Web System",
       "description": "Our Final project in ITE 16, built with my team: a web system that keeps records of stray animals and helps people adopt them.",
       "image": "images/project2.jpg",
       "imageAlt": "Title card for the Pet Shelter Management Web System project",
       "technologies": ["Web app", "Database", "Teamwork"],
       "link": "https://github.com/"
+      
     },
     {
       "title": "Auto ID Photo Maker",
