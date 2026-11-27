@@ -1,0 +1,97 @@
+{
+  "personalInfo": {
+    "fullName": "Jade Valiant A. Balansag",
+    "displayName": "Jade",
+    "role": "IT Student | Aspiring Frontend Developer",
+    "tagline": "I build websites that are clear, quick and a little bit fun.",
+    "profileImage": "images/profile.jpg",
+    "profileImageAlt": "Portrait of Jade Balansag wearing a black and yellow hoodie",
+    "ctaText": "See my projects",
+    "ctaLink": "#projects",
+    "email": "jadebalansag05@gmail.com"
+  },
+  "about": {
+    "intro": "I'm an Information Technology student working toward a career in software and frontend development. I like turning an idea into something people can click, scroll and use.",
+    "background": "My courses include Data Structures and Algorithms and Integrative Programming and Technologies. I learn the most by building projects with my classmates.",
+    "interests": ["Web design", "Building websites and web apps", "Playing games"],
+    "goals": "I want to grow into a frontend developer who builds interfaces that are easy to use and nice to look at."
+  },
+  "socialLinks": [
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/JadeValiantb"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": ["HTML", "CSS", "JavaScript", "Responsive design"]
+    },
+    {
+      "category": "Programming",
+      "items": ["Python", "JavaScript", "Java", "C"]
+    },
+    {
+      "category": "Tools",
+      "items": ["Git & GitHub", "VS Code", "Browser DevTools"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "dates": "Currently enrolled",
+      "description": "Studying subjects such as Web System, Integrative Programming and Technologies, Advanced Database Management Systems and Computer Vision."
+    }
+  ],
+  "projects": [
+    {
+      "title": "BestDPS",
+      "description": "A website that i created just to practice my HTML, CSS and skills.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Title card for the BestDPS website project",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "link": "https://github.com/"
+    },
+    
+    {
+      "title": "Pet Shelter Management Web System",
+      "description": "Our Final project in ITE 16, built with my team: a web system that keeps records of stray animals and helps people adopt them.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Title card for the Pet Shelter Management Web System project",
+      "technologies": ["Web app", "Database", "Teamwork"],
+      "link": "https://github.com/"
+    },
+    {
+      "title": "Auto ID Photo Maker",
+      "description": "A computer vision midterm project that detects a face and automatically produces a properly cropped ID photo.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Title card for the Auto ID Photo Maker project",
+      "technologies": ["Python", "OpenCV"],
+      "link": "https://github.com/"
+    },
+    {
+      "title": "Coffee Shop Landing Page",
+      "description": "A landing page for a coffee e-commerce website.",
+      "image": "images/project4.jpg",
+      "imageAlt": "Screenshot of the coffee shop landing page",
+      "technologies": ["HTML", "CSS"],
+      "link": "https://github.com/"
+    },
+    {
+      "title": "Hospital Management System",
+      "description": "A class project made with my team: a management system for a hospital.",
+      "image": "images/project5.jpg",
+      "imageAlt": "Screenshot of the Hospital Management System",
+      "technologies": ["HTML", "CSS", "JavaScript", "Teamwork"],
+      "link": "https://github.com/"
+    }
+  ],
+  "footer": {
+    "text": "Built with HTML, CSS and JavaScript."
+  }
+}
