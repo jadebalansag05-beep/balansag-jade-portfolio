@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Portfolio</title>
+  <meta name="description" content="A personal portfolio website built with HTML, CSS, JavaScript and JSON.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#top" id="logo"></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-btn" id="themeBtn">Dark mode</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Shown while the JSON file is loading, or if it fails -->
+    <p id="status" class="status" role="status">Loading portfolio...</p>
+
+    
+    <div id="content" hidden>
+      <section id="top" class="hero" aria-labelledby="heroName">
+        <div class="hero-text">
+          <p class="hero-role" id="heroRole"></p>
+          <h1 id="heroName"></h1>
+          <p class="lead" id="heroTagline"></p>
+          <div class="actions">
+            <a class="btn primary" id="heroCta" href="#projects"></a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img id="heroImage" alt="" width="300" height="350">
+        </figure>
+      </section>
+
+      <section id="about" class="section" aria-labelledby="aboutTitle">
+        <h2 id="aboutTitle">About me</h2>
+        <div class="about-grid" id="aboutList"></div>
+      </section>
+
+      <section id="skills" class="section" aria-labelledby="skillsTitle">
+        <h2 id="skillsTitle">Skills</h2>
+        <div class="skill-grid" id="skillList"></div>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projectsTitle">
+        <h2 id="projectsTitle">Projects</h2>
+        <div class="filters" id="projectFilters" role="group" aria-label="Filter projects by technology"></div>
+        <div class="project-grid" id="projectList"></div>
+        <p class="empty" id="projectEmpty" hidden>No projects match this filter.</p>
+      </section>
+
+      <section id="education" class="section" aria-labelledby="educationTitle">
+        <h2 id="educationTitle">Education</h2>
+        <div class="education-list" id="educationList"></div>
+      </section>
+
+      <section id="contact" class="section contact" aria-labelledby="contactTitle">
+        <div class="contact-box">
+          <h2 id="contactTitle">Let's work together</h2>
+          <div class="actions">
+            <a class="btn primary" id="mailLink" href="#contact"></a>
+            <button class="btn" id="copyBtn" type="button">Copy email</button>
+          </div>
+          <ul class="social" id="socialList"></ul>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="footer"></footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">Top</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

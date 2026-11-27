@@ -1,0 +1,571 @@
+/* =====================================================
+   THEME COLORS (from your calculator)
+   #fdf0cf  cream       #f7cf9d  peach       #f4a95a  orange
+   #f5a623  deep orange (buttons, active)    #f9c27e  light orange
+   #333333  dark text   #8a4500  link color (dark enough to read)
+   ===================================================== */
+
+/* ===== Basic reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* so the sticky header does not cover section titles */
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #333333;
+  background: linear-gradient(135deg, #fdf0cf, #f7cf9d, #f4a95a);
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.2;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ===== Keyboard focus (visible outline) ===== */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #333333;
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 10px;
+  top: -60px;
+  padding: 8px 14px;
+  background-color: #333333;
+  color: #ffffff;
+  border-radius: 8px;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+/* ===== Blurry color circles behind the glass ===== */
+.blob {
+  position: fixed;
+  z-index: -1;
+  border-radius: 50%;
+  filter: blur(70px);
+  opacity: 0.6;
+}
+
+.blob1 {
+  width: 380px;
+  height: 380px;
+  top: 8%;
+  left: -100px;
+  background-color: #f5a623;
+}
+
+.blob2 {
+  width: 340px;
+  height: 340px;
+  bottom: 5%;
+  right: -80px;
+  background-color: #f9c27e;
+}
+
+/* ===== Glass look (shared by all these items) ===== */
+.site-header,
+.card,
+.project,
+.btn,
+.theme-btn,
+.menu-btn,
+.filter-btn,
+.chips li,
+.contact-box {
+  background-color: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 8px 32px rgba(244, 169, 90, 0.35);
+}
+
+/* ===== Header ===== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 14px 40px;
+  border-top: none;
+}
+
+.logo {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+}
+
+.nav a {
+  display: inline-block;
+  margin-right: 14px;
+  padding: 8px 10px;
+  text-decoration: none;
+  border-radius: 12px;
+}
+
+.nav a:hover,
+.nav a.active {
+  background-color: #f9c27e;
+}
+
+.theme-btn,
+.menu-btn {
+  padding: 7px 14px;
+  font-size: 15px;
+  color: #333333;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.menu-btn {
+  display: none; /* only shown on small screens */
+}
+
+/* ===== Status (loading / error) ===== */
+.status {
+  max-width: 600px;
+  margin: 80px auto;
+  padding: 24px;
+  text-align: center;
+  font-size: 20px;
+}
+
+.status.error {
+  background-color: #ffffff;
+  border: 2px solid #b00020;
+  border-radius: 16px;
+  color: #7a0016;
+}
+
+.status.error p {
+  margin-bottom: 16px;
+}
+
+/* ===== Sections ===== */
+.section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 40px;
+}
+
+.section h2 {
+  font-size: 36px;
+  margin-bottom: 24px;
+}
+
+/* ===== Hero (Flexbox) ===== */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 70px 40px;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 280px;
+  margin-right: 40px;
+  margin-bottom: 30px;
+}
+
+.hero-role {
+  font-weight: bold;
+  color: #8a4500;
+  margin-bottom: 10px;
+}
+
+.hero h1 {
+  font-size: 48px;
+}
+
+.lead {
+  font-size: 20px;
+  margin: 20px 0 28px 0;
+}
+
+.hero-photo img {
+  width: 300px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 4px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 8px 32px rgba(244, 169, 90, 0.5);
+}
+
+/* ===== Buttons ===== */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  margin: 0 12px 12px 0;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #333333;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: rgba(255, 255, 255, 0.7);
+}
+
+.btn.primary {
+  background-color: #f5a623;
+}
+
+.btn.primary:hover {
+  background-color: #f9c27e;
+}
+
+/* ===== Cards (About, Skills, Education) ===== */
+.card {
+  padding: 24px;
+  border-radius: 16px;
+}
+
+.card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  margin-bottom: 10px;
+}
+
+.about-grid,
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.plain-list {
+  margin-left: 20px;
+}
+
+.education-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.edu-program {
+  font-weight: bold;
+}
+
+.edu-dates {
+  color: #8a4500;
+}
+
+/* ===== Chips (skill items and project tags) ===== */
+.chips {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.chips li {
+  margin: 0 8px 8px 0;
+  padding: 3px 12px;
+  font-size: 15px;
+  border-radius: 15px;
+  box-shadow: none;
+}
+
+/* ===== Projects (Grid) ===== */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.filter-btn {
+  margin: 0 8px 8px 0;
+  padding: 8px 18px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333333;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background-color: #f5a623;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.project {
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.project:hover {
+  transform: translateY(-6px);
+}
+
+.project[hidden] {
+  display: none; /* makes the filter work with the hidden attribute */
+}
+
+.project-image {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.project-body {
+  padding: 20px;
+}
+
+.project h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.project p {
+  margin-bottom: 12px;
+}
+
+.project-link,
+.social a {
+  font-weight: bold;
+  color: #8a4500;
+}
+
+.empty {
+  margin-top: 16px;
+  font-weight: bold;
+}
+
+/* ===== Contact ===== */
+.contact {
+  text-align: center;
+}
+
+.contact-box {
+  padding: 50px 30px;
+  border-radius: 20px;
+}
+
+.contact .actions {
+  justify-content: center;
+}
+
+.social {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.social li {
+  margin: 0 12px;
+}
+
+/* ===== Footer ===== */
+.site-footer {
+  text-align: center;
+  padding: 28px 20px;
+  font-size: 15px;
+}
+
+/* ===== Back to top button ===== */
+.to-top {
+  display: none;
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  padding: 12px 16px;
+  font-size: 15px;
+  font-weight: bold;
+  color: #333333;
+  background-color: #f5a623;
+  border: 2px solid #ffffff;
+  border-radius: 25px;
+  cursor: pointer;
+  z-index: 20;
+}
+
+.to-top.show {
+  display: block;
+}
+
+/* ===== Dark mode (JavaScript adds class="dark" to the body) ===== */
+body.dark {
+  color: #fdf0cf;
+  background: linear-gradient(135deg, #2b2118, #4a3320, #7a4a1c);
+  background-attachment: fixed;
+}
+
+body.dark .blob {
+  opacity: 0.3;
+}
+
+body.dark .site-header,
+body.dark .card,
+body.dark .project,
+body.dark .btn,
+body.dark .theme-btn,
+body.dark .menu-btn,
+body.dark .filter-btn,
+body.dark .chips li,
+body.dark .contact-box {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+body.dark .btn,
+body.dark .theme-btn,
+body.dark .menu-btn,
+body.dark .filter-btn {
+  color: #fdf0cf;
+}
+
+/* orange buttons keep dark text so they stay easy to read */
+body.dark .btn.primary,
+body.dark .filter-btn.active {
+  background-color: #f5a623;
+  color: #333333;
+  border-color: #f5a623;
+}
+
+body.dark .nav a:hover,
+body.dark .nav a.active {
+  background-color: #7a4a1c;
+}
+
+body.dark .hero-role,
+body.dark .edu-dates,
+body.dark .project-link,
+body.dark .social a {
+  color: #f9c27e;
+}
+
+body.dark a:focus-visible,
+body.dark button:focus-visible {
+  outline-color: #fdf0cf;
+}
+
+body.dark .status.error {
+  background-color: #3b1a1a;
+  color: #ffd6d6;
+  border-color: #ff8a8a;
+}
+
+/* ===== Tablet ===== */
+@media (max-width: 1000px) {
+  .project-grid,
+  .about-grid,
+  .skill-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===== Phone ===== */
+@media (max-width: 700px) {
+  .site-header {
+    padding: 14px 20px;
+  }
+
+  .section,
+  .hero {
+    padding: 40px 20px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero-text {
+    margin-right: 0;
+  }
+
+  .hero-photo img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+  }
+
+  .project-grid,
+  .about-grid,
+  .skill-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  /* the menu is closed until the Menu button is pressed */
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+  }
+
+  .nav.open {
+    max-height: 400px;
+    padding-top: 14px;
+  }
+
+  .nav a {
+    margin: 0 0 8px 0;
+  }
+
+  .theme-btn {
+    margin-bottom: 8px;
+  }
+}
