@@ -69,7 +69,7 @@
     {
       "title": "MineSafe System",
       "description": "A web application for managing safety protocols in mining operations.",
-      "image": "images/project6.jpg",
+      "image": "images/project6.png",
       "imageAlt": "Screenshot of the MineSafe System interface",
       "technologies": ["HTML", "CSS", "JavaScript"],
       "link": "https://github.com/"
