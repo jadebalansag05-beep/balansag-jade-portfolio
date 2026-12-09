@@ -67,11 +67,11 @@
       "link": "https://github.com/"
     },
     {
-      "title": "Coffee Shop Landing Page",
-      "description": "A landing page for a coffee e-commerce website.",
-      "image": "images/project4.jpg",
-      "imageAlt": "Screenshot of the coffee shop landing page",
-      "technologies": ["HTML", "CSS"],
+      "title": "MineSafe System",
+      "description": "A web application for managing safety protocols in mining operations.",
+      "image": "images/project6.jpg",
+      "imageAlt": "Screenshot of the MineSafe System interface",
+      "technologies": ["HTML", "CSS", "JavaScript"],
       "link": "https://github.com/"
     },
     {
